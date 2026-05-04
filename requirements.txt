@@ -1,0 +1,9 @@
+requests 
+beautifulsoup4 
+lxml
+typer
+playwright
+google-generativeai  
+pyyaml
+playwright 
+python-dotenv
