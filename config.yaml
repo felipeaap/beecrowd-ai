@@ -1,6 +1,6 @@
-gemini_api_key: "AIzaSyB_wQlx0i3U66Kbw2dpGdKsweipd8np_nk"
+gemini_api_key: ""
 max_attempts: 3
 timeout: 2
 language: "python3"
-BEE_EMAIL: "felipeplentz0@gmail.com"
-BEE_PASSWORD: "Felipe2026@"
+BEE_EMAIL: ""
+BEE_PASSWORD: ""
