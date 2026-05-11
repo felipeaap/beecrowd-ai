@@ -1,12 +1,10 @@
 import typer
 import json
 from core.pipeline import solve_problem
-from beecrowd.session import ensure_logged_in
 app = typer.Typer()
 
 @app.command()
 def solve(problem_id: int, submit: bool = False, attempts: int = 3):
-    ensure_logged_in()
     solve_problem(problem_id, submit=submit, max_attempts=attempts)
 
 @app.command()

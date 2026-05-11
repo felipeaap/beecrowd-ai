@@ -1,4 +1,4 @@
-from google import generativeai as genai
+import google.generativeai as genai
 import time
 import yaml
 
@@ -7,7 +7,7 @@ with open("config.yaml", "r") as f:
 
 genai.configure(api_key=CONFIG["gemini_api_key"])
 
-MODEL_NAME = CONFIG.get("model", "gemini-1.5-pro")
+MODEL_NAME = CONFIG.get("default_model", "gemini-1.5-flash")
 MAX_RETRIES = CONFIG.get("max_retries", 3)
 TEMPERATURE = CONFIG.get("temperature", 0.2)
 
